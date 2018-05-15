@@ -5,6 +5,10 @@
   * [API 使用](./useguide-api)
   * [Registry 使用](./useguide-registry)
 - [相关配置](./client-configuration)
+- 已有度量指标
+  * Bulit-in 扩展 Metrics
+  * Sofa-rpc metrics
+
 - 更多
   * FAQ
   * RELEASE NOTES
