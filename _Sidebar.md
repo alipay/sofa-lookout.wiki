@@ -6,7 +6,7 @@
   * [Registry 使用](./useguide-registry)
 - [相关配置](./client-configuration)
 - 已有度量指标
-  * Bulit-in 扩展 Metrics
+  * [Bulit-in 扩展 Metrics](./client-ext-metrics)
   * Sofa-rpc Metrics
 
 - 更多
