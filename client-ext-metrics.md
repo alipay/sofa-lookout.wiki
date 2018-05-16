@@ -1,4 +1,7 @@
 # 客户端内置扩展 Metrics 指标
+
+目前默认生效的的扩展模块是: lookout-ext-jvm 。 lookout-ext-os 暂时并未生效，可以按照 SPI 机制生效之。 
+
 ## Jvm 线程
 | metric name |  metric tags |  specification |
 | --- |  --- |  --- |
