@@ -1,30 +1,40 @@
 # 客户端内置扩展 Metrics 指标
-| metric name |  metric tags |  specification |
+
+| Jvm 线程 |  metric tags |  specification |
 | --- |  --- |  --- |
-| Jvm 线程 |  --- |  --- |
 | jvm.threads.totalStarted |   |  --- |
 | jvm.threads.active |   |  --- |
 | jvm.threads.peak |  |  --- |
 | jvm.threads.daemon |   |  --- |
-| Jvm 类加载 |  --- |  --- |
+
+| Jvm 类加载 |   metric tags |  specification |
+| --- |  --- |  --- |
 | jvm.classes.unloaded |   |  --- |
 | jvm.classes.loaded |  |  --- |
 | jvm.classes.total |  |  --- |
-| Jvm 内存 |  --- |  --- |
+
+| Jvm 内存 |   metric tags |  specification |
+| --- |  --- |  --- |
 | jvm.memory.heap.init |  |  --- |
 | jvm.memory.heap.used |   |  --- |
 | jvm.memory.heap.max |  |  --- |
 | jvm.memory.heap.committed | |  --- |
-| Jvm 垃圾回收 |  --- |  --- |
+
+| Jvm 垃圾回收 |   metric tags |  specification |
+| --- |  --- |  --- |
 | jvm.gc.young.time |  |  --- |
 | jvm.gc.young.count |  |  --- |
 | jvm.gc.old.time |   |  --- |
 | jvm.gc.old.count |   |  --- |
-| Jvm 文件系统信息 |  --- |  --- |
+
+| 机器文件系统信息 |   metric tags |  specification |
+| --- |  --- |  --- |
 | instance.file.system.free.space | root（文件系统根目录名） |  --- |
 | instance.file.system.total.space | root  |  --- |
 | instance.file.system.usabe.space | root  |  --- |
-| 机器信息 |  --- |  --- |
+
+| 机器信息 |   metric tags |  specification |
+| --- |  --- |  --- |
 | instance.mem.free |   |  --- |
 | instance.mem.total |   |  --- |
 | instance.processors |  |  --- |
