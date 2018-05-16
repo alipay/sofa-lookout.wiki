@@ -23,6 +23,8 @@
 ```
 #### （2）启动samples, 后可以访问：`http://localhost:${com.alipay.sofa.lookout.prometheus-exporter-server-port}`
 
+默认端口是：9494， 但是可以通过上面占位符对应的配置项进行修改。
+
 #### （3）可以配合 prometheus 服务查看
 
 - prometheus.yml 编辑可以抓取该项目信息, 假设本机IP：10.15.232.20
