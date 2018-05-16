@@ -1,6 +1,8 @@
 # 用户手册
 ## 客户端 API 使用说明
 
+Lookout 客户端设计上保持了 API 与 实现解耦。如果我们只需要基于 Lookout API 进行埋点，那么只需要依赖 API 包即可。在没有依赖具体实现模块依赖时（比如 client 依赖 或 sofa boot（spring boot）Start 依赖），API 包会自动使用 NoopRegistry,使得所有埋点的地方都已空实现替代。
+
 ### 1.API 依赖引入
 
 ```xml
