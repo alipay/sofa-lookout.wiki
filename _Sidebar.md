@@ -11,4 +11,4 @@
 
 - 更多
   * FAQ
-  * RELEASE NOTES
+  * 发展规划
