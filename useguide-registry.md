@@ -72,7 +72,3 @@ docker run -d -p 9090:9090 -v prometheus.yml:/etc/prometheus/prometheus.yml  --n
 ```
 
 - 启动后访问：http://localhost:8080/metrics
-
-### 3.lookout-reg-server
-
-默认依赖的，该模块作用是向 Lookout Server 进行 metrics 数据上报；更多细节（TODO）
