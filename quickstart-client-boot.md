@@ -26,7 +26,7 @@ Counter counter = registry.counter(registry.createId("http_requests_total").with
 counter.inc();
 ```
 
-更多细节参考样例工程: lookout-client-samples-boot
+更多细节参考样例工程: [lookout-client-samples-boot](https://github.com/alipay/sofa-lookout/tree/master/client/samples/lookout-client-samples-boot)
 
 ### 配置项要求
 
@@ -48,4 +48,4 @@ counter.inc();
 </dependency>
 ```
 
-通过 `metrics-core` 作为公共注册表，将 lookout 的 metrics 也登记其中。更多细节参考样例工程: lookout-client-samples-boot
+通过 `metrics-core` 作为公共注册表，将 lookout 的 metrics 也登记其中。更多细节参考样例工程: [lookout-client-samples-boot](https://github.com/alipay/sofa-lookout/tree/master/client/samples/lookout-client-samples-boot)
