@@ -47,7 +47,7 @@ docker run -d -p 9090:9090 -v prometheus.yml:/etc/prometheus/prometheus.yml  --n
 
 
 
-### 2.lookout-reg-dropwizard
+### 2. 对接 Dropwizard
 
 可以将通过 Lookout Client 采集的 metrics 数据适配注册在 [Dropwizard Metrics](https://metrics.dropwizard.io/4.0.0/) 上。
 
@@ -55,7 +55,7 @@ docker run -d -p 9090:9090 -v prometheus.yml:/etc/prometheus/prometheus.yml  --n
 
 - 辅助依赖
 
-```
+```xml
 <dependency>
      <groupId>com.alipay.sofa.lookout</groupId>
      <artifactId>lookout-reg-dropwizard</artifactId>
