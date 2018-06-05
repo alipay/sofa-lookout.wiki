@@ -1,6 +1,6 @@
 - 快速开始
+  * [SOFABoot 项目](./quickstart-client-boot)
   * [普通 Java 项目](./quickstart-client-java)
-  * [SpringBoot 项目](./quickstart-client-boot)
 - 使用手册
   * [API 使用](./useguide-api)
   * [Registry 使用](./useguide-registry)
