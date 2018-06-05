@@ -9,7 +9,6 @@
 - 已有度量指标
   * [内置扩展 Metrics](./client-ext-metrics)
   * SOFARPC Metrics
-
 - 更多
   * FAQ
   * [发展规划](./plan)
