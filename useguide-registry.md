@@ -1,13 +1,12 @@
 # 使用手册
+
 ## Registry 的使用
 
 不同的 Registry 提供了不同的访问 Metrics 的方式。
 
-### 1.lookout-reg-prometheus
+### 1. 对接到 Prometheus
 
-提供了与 [Prometheus](https://prometheus.io/) 集成的能力。详细可以参考样例工程：
-
-#### （1）加入依赖
+SOFALookout 的数据可以对接到 [Prometheus](https://prometheus.io/) 上面，首先需要在工程中加入依赖：
 
 ```xml
 <dependency>
@@ -21,6 +20,7 @@
      <version>${lookout.client.version}</version>
 </dependency>
 ```
+
 #### （2）启动samples, 后可以访问：`http://localhost:${com.alipay.sofa.lookout.prometheus-exporter-server-port}`
 
 默认端口是：9494， 但是可以通过上面占位符对应的配置项进行修改。
