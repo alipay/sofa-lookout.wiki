@@ -1,5 +1,5 @@
 # 客户端快速开始
-##  SpringBoot (SofaBoot)项目
+##  SpringBoot (SOFABoot)项目
 
 - 在应用中加入 client 的 starter
 
