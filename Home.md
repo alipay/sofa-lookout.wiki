@@ -24,5 +24,4 @@ EXTS:  |   JVM,OS,GC...       +----+
 
 ## 服务器端服务
 
-SOFALookout Server 可以帮助我们解决分布式环境下系统状态度量的问题，它的数据源包括但不限于使用 Lookout-client 包的项目。
-服务端架构图（下个版本提供，敬请期待）
+SOFALookout Server 可以帮助我们解决分布式环境下系统状态度量的问题，它的数据源包括但不限于使用 lookout-client 包的项目。服务端将在下个版本中提供，敬请期待。
