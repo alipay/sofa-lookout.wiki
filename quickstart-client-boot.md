@@ -46,7 +46,6 @@ public void init() {
 <dependency>
     <groupId>com.alipay.sofa.lookout</groupId>
     <artifactId>lookout-reg-dropwizard</artifactId>
-    <version>1.4.0</version>
 </dependency>
 <dependency>
     <groupId>io.dropwizard.metrics</groupId>
