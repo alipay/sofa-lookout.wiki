@@ -28,3 +28,20 @@ counter.inc();
 - 配置项要求
 
 在 SpringBoot 项目中，配置文件中必须指定应用名：`spring.application.name=xx`。更多 Lookout Client 配置项，请参考配置说明部分。
+
+## 与  SpringBoot Actuator 搭配使用
+
+- 需要添加依赖
+
+```
+<dependency>
+    <groupId>com.alipay.sofa.lookout</groupId>
+    <artifactId>lookout-reg-dropwizard</artifactId>
+    <version>${lookout.client.version}</version>
+</dependency>
+<dependency>
+    <groupId>io.dropwizard.metrics</groupId>
+    <artifactId>metrics-core</artifactId>
+</dependency>
+```
+通过 `metrics-core` 作为公共注册表，将 lookout 的 metrics 也登记其中。更多细节参考样例工程: lookout-client-samples-boot
