@@ -14,20 +14,12 @@
 ## 客户端调用信息
 | metric name |   metric tags |  specification |
 | --- |  --- |  --- |
-| rpc.consumer.service.stats.total_count |  |  某个具体接口总的被用次数 |
-| rpc.consumer.service.stats.total_time |   |  某个具体接口总的调用时间 |
-| rpc.consumer.service.stats.fail_count |  |  某个具体接口总的调用失败次数 |
-| rpc.consumer.service.stats.fail_time | |  某个具体接口总的调用失败时间 |
-| rpc.provider.service.stats.request_size |  |  某个具体接口请求大小 |
-| rpc.provider.service.stats.response_size | |  某个具体接口响应大小 |
+| rpc.consumer.service.stats| app,service,method,protocol,invoke_type,target_app |  某个具体接口总的调用信息 |
 
 ## 客户端被调用信息
 | metric name |   metric tags |  specification |
 | --- |  --- |  --- |
-| rpc.provider.service.stats.total_count |  |  某个具体接口总的调被用次数 |
-| rpc.provider.service.stats.total_time |   |  某个具体接口总的处理时间 |
-| rpc.provider.service.stats.fail_count |  |  某个具体接口总的被调用失败次数 |
-| rpc.provider.service.stats.fail_time | |  某个具体接口总的被调用失败时间 |
+| rpc.provider.service.stats|app,service,method,protocol,caller_app  |  某个具体接口总的被调用信息 |
 
 
 对于客户端和服务端的调用,框架层统计以上的信息,经过 Metrics 的计算.会计算出来 如下的数据.
