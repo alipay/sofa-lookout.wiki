@@ -35,7 +35,7 @@ scrape_configs:
 有了上面的配置文件之后，可以再到本地通过 Docker 来启动 Prometheus：
 
 ```
-docker run -d -p 9090:9090 -v prometheus.yml:/etc/prometheus/prometheus.yml  --name prom prom/prometheus:master
+docker run -d -p 9090:9090 -v $PWD/prometheus.yml:/etc/prometheus/prometheus.yml  --name prom prom/prometheus:master
 ```
 
 然后通过浏览器访问: http://localhost:9090，再通过 PromQL 查询即可查询到对应的 Metrics。
