@@ -45,6 +45,7 @@ id.withTag(LookoutConstants.LOW_PRIORITY_TAG);
 （尤其是运行期的 Counter, Timer, DistributeSummary 这些 metrics）某个类型的 tag 的 values 尽量是稳定不变有限集合，而且 tags 尽量少，防止 metrics 数量超过最大限制！ 比如：rpc 场合 service, method 两个 tag 对应的值是有限较小的；
 反例是每次 rpc 调用都有是个独立的 tag-value。 因此，总体原则自定义打 tags 时要尽量少，对应 values 的集合数量尽量小；
 专门用途的 TAG 名称: "priority": 表示优先级。
+- 系统保留的 tag key 统配格式`_*_`,以下划线开始，以下划线结束。 `请不要使用这种格式的 key，可能会被系统覆盖或丢弃`
 
 ### 3.可接入的统计( Metric )类型API
 
