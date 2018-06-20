@@ -1,4 +1,4 @@
-# 开发共享代码指导
+# 开发贡献代码指南
 
 ## 首先参考基本[代码贡献需知](https://github.com/alipay/sofa-lookout/blob/master/CONTRIBUTING.md)
 
