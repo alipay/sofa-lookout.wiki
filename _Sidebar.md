@@ -11,4 +11,5 @@
   * [SOFARPC Metrics](./SOFARPC-Metrics)
 - 更多
   * FAQ
+  * [开发手册](./development-useguide)
   * [发展规划](./plan)
