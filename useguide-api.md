@@ -28,7 +28,7 @@ id = basicId.withTag("service", "com.alipay.demo.demoService")
 
 上面是 Id 的简单示例了，如何创建 Id，如何打 tag，（每打一次 tag，都会生成并返回一个新的 Id 对象引用）切记！使用返回新的 Id 对象了哦。
 
-* 不要主动缓存 Id 或具体的 Metric 对象,Lookout 的 Registry 会记录。相等的 Id （ name 和 tags 一样）会复用已有的Id 对应 Metric 对象。
+* 不要主动缓存 Id 或具体的 Metric 对象,Lookout 的 Registry 已经登记记录了。相等的 Id （ name 和 tags 一样）会复用已有的Id 对应 Metric 对象。
 
 #### 2.1 Priority tag (不是必须)
 
