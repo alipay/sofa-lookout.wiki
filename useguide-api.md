@@ -8,7 +8,7 @@ SOFALookout 客户端设计上保持了 API 与实现解耦。如果我们只需
 
 ```xml
 <dependency>
-    <groupId>com.alipay.lookout</groupId>
+    <groupId>com.alipay.sofa.lookout</groupId>
     <artifactId>lookout-api</artifactId>
     <version>${lookout.client.version}</version>
 </dependency>
