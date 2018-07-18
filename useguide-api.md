@@ -19,8 +19,8 @@ SOFALookout 客户端设计上保持了 API 与实现解耦。如果我们只需
 Lookout metrics 相比传统的 metrics 库单一维度的信息描述，提供了支持多维度描述的 tags 能力。 Lookout metrics 的唯一标识 Id 类，由 name 和 tags 构成。
 
 ```java
-Id id = registry.createId("rpc.provider.service.stats");
-id = id.withTag("service", "com.alipay.demo.demoService")
+Id basicId = registry.createId("rpc.provider.service.stats");
+id = basicId.withTag("service", "com.alipay.demo.demoService")
             .withTag("method", "sayHi")
             .withTag("protocol", "tr")
             .withTag("alias", "group1");
