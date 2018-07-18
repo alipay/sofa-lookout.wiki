@@ -20,7 +20,7 @@ Lookout metrics 相比传统的 metrics 库单一维度的信息描述，提供�
 
 ```java
 Id id = registry.createId("rpc.provider.service.stats");
-basicId = id.withTag("service", "com.alipay.demo.demoService")
+id = id.withTag("service", "com.alipay.demo.demoService")
             .withTag("method", "sayHi")
             .withTag("protocol", "tr")
             .withTag("alias", "group1");
